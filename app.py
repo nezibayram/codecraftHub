@@ -10,6 +10,10 @@ from datetime import datetime
 
 app = Flask(__name__)
 
+from flask_cors import CORS
+CORS(app)
+
+
 # Configuration
 DATA_FILE = 'courses.json'
 
